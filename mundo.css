@@ -1,0 +1,107 @@
+/* Innovate Solutions Group: colores del logo (azul noche, celeste y verde) y Archivo ancha */
+:root{
+  --bg:#091627;--bg-2:#0d1e34;--card:#11253f;--line:rgba(190,224,255,.17);
+  --ink:#fff;--soft:#b4c6da;--cyan:#01caf8;--mint:#20dfa0;--noche:#091627;--tinta:#05698a;
+  --grad:linear-gradient(100deg,#01caf8,#20dfa0);
+  --head:'Archivo',system-ui,sans-serif;--body:'Archivo',system-ui,sans-serif;
+}
+::selection{background:var(--mint);color:var(--noche)}
+h1,h2,h3{font-stretch:118%;letter-spacing:-.025em}
+h2{font-weight:750}
+.brand b{color:var(--mint)}
+.grad{background:none;color:var(--mint)}
+.btn{color:var(--noche)}
+.brand img{border-radius:0}
+.btn-ghost{color:var(--ink)}
+.top.scrolled{background:rgba(9,22,39,.94)}
+.aurora,.hero::after{display:none}
+.sec-alt{background:var(--bg-2)}
+.panel,.panel-main,.tile,.tile-big,.steps li,.timeline li,.phone,.flow li,details{background:var(--card);box-shadow:none}
+.phone{box-shadow:0 30px 70px rgba(2,8,18,.45)}
+.btn:hover{box-shadow:0 10px 30px rgba(1,202,248,.25)}
+
+/* portada */
+.portada{padding:136px 0 48px}
+.portada h1{font-size:clamp(2.3rem,6vw,5.2rem);font-weight:850;line-height:1.02}
+.portada h1 a{display:block;text-decoration:none;padding:.08em 0}
+.portada h1 a+a{border-top:2px solid var(--line);margin-top:.14em;padding-top:.22em}
+.portada h1 b{color:var(--cyan);font-weight:inherit}
+.portada h1 a+a b{color:var(--mint)}
+.portada h1 a+a:hover{text-decoration-color:var(--mint)}
+.portada h1 a:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:.12em;text-decoration-color:var(--mint)}
+.bajada{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:34px}
+.bajada p{max-width:46ch;color:var(--soft);font-size:1.15rem}
+
+/* escenario de aplicaciones */
+.escenario{background:var(--bg-2);padding:72px 0 88px}
+.escenario h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.pestanas{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-bottom:2px solid var(--line)}
+.pestanas button{font:750 clamp(1rem,2.2vw,1.5rem)/1.2 var(--head);font-stretch:112%;text-align:left;color:#8ea4bd;background:none;border:0;border-bottom:4px solid transparent;margin-bottom:-2px;padding:0 8px 16px 0;cursor:pointer;transition:color 150ms,border-color 150ms}
+.pestanas button span{display:block;font:500 .9rem var(--body);margin-top:2px}
+.pestanas button:hover{color:#fff}
+.pestanas button[aria-selected="true"]{color:var(--mint);border-color:var(--mint)}
+.panelapp{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center;padding-top:44px}
+.con-pestanas .panelapp{display:none}
+.con-pestanas .panelapp.activo{display:grid}
+.panelapp h3{font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:750}
+.ficha p{color:var(--soft);margin-top:16px;max-width:44ch}
+.ficha .precio{color:#fff;font-weight:700;margin-top:22px}
+.enlace{display:inline-block;margin-top:22px;padding:13px 24px;border:2px solid var(--mint);border-radius:8px;color:var(--mint);font-weight:700;text-decoration:none}
+.enlace:hover{background:var(--mint);color:var(--noche)}
+.panelapp figure{display:flex;justify-content:center;background:var(--card);border-radius:14px;padding:36px 24px 0;height:480px;overflow:hidden;align-items:flex-start}
+.panelapp figure img{border-radius:14px 14px 0 0;box-shadow:0 24px 50px rgba(2,8,18,.5)}
+.movil figure img{width:min(330px,100%);height:auto}
+.ancha figure{align-items:center;padding:24px}
+.ancha figure img{width:100%;height:auto;border-radius:10px}
+.activo figure img{animation:sube 420ms cubic-bezier(.16,1,.3,1)}
+@keyframes sube{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+
+/* software a medida: hoja clara */
+.medida{background:#fff;color:var(--noche);padding:104px 0 96px}
+.titular{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.titular h2{font-size:clamp(1.9rem,4.2vw,3.4rem);max-width:20ch;line-height:1.05}
+.medida .btn,.vende .btn.oscuro{background:var(--noche);color:#fff}
+.servicios{margin-top:56px;border-top:3px solid var(--noche)}
+.servicios div{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid #d3dfe8}
+.servicios dt{font:750 clamp(1.4rem,2.8vw,2.2rem)/1.15 var(--head);font-stretch:118%;letter-spacing:-.02em;color:var(--tinta)}
+.servicios dd{color:#44566b;max-width:48ch}
+.como{font-size:1.5rem;margin:76px 0 30px}
+.ruta{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:r}
+.ruta li{counter-increment:r;border-top:2px solid var(--tinta);padding:24px 20px 0 0;position:relative;color:#44566b}
+.ruta li::before{content:counter(r);position:absolute;top:-16px;left:0;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:#fff;font:700 .9rem/30px var(--head);text-align:center}
+.ruta strong{display:block;color:var(--noche);font-size:1.15rem;margin-top:4px}
+
+/* marketing: bloque menta */
+.vende{background:var(--mint);color:var(--noche);padding:100px 0}
+.vende-in{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.vende h2{font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.05}
+.vende p{margin:20px 0 32px;max-width:46ch}
+.chat{list-style:none;display:flex;flex-direction:column;gap:10px}
+.chat li{max-width:85%;padding:13px 18px;border-radius:16px}
+.chat .el{background:#fff;border-bottom-left-radius:4px;align-self:flex-start}
+.chat .yo{background:var(--noche);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.chat .aviso{align-self:center;background:none;border:2px solid var(--noche);font-weight:700;margin-top:10px}
+
+.cierre{padding:120px 0;text-align:center}
+.cierre h2{font-size:clamp(2.2rem,6vw,4.6rem)}
+.cierre p{color:var(--soft);margin:18px 0 32px}
+
+@media (max-width:860px){
+  .portada{padding:108px 0 40px}
+  .panelapp,.titular,.vende-in,.servicios div{grid-template-columns:minmax(0,1fr)}
+  .panelapp{gap:28px;padding-top:30px}
+  .panelapp figure{height:420px}
+  .ancha figure{height:auto}
+  .titular{gap:28px;justify-items:start}
+  .servicios div{gap:6px}
+  .ruta{grid-template-columns:1fr 1fr;row-gap:44px}
+  .medida,.vende{padding:70px 0}
+}
+@media (max-width:520px){
+  .ruta{grid-template-columns:1fr}
+  .pestanas button{font-size:.95rem}
+  .pestanas button span{font-size:.75rem}
+  .bajada .btn{width:100%}
+  .top .brand span{font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){.activo figure img{animation:none}}

@@ -1,9 +1,18 @@
 // Configuración del sitio: cambia aquí el número de WhatsApp
 (function () {
   var WHATSAPP = '593998386074';
-  var MENSAJE = 'Hola, vengo de la página web y quiero información sobre mi tienda online.';
-  var link = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(MENSAJE);
-  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = link; });
+  // data-wa="clave" elige el mensaje; sin clave se usa el de la tienda (o el general en la portada)
+  var MENSAJES = {
+    tienda: 'Hola, vengo de la página web y quiero información sobre mi tienda online.',
+    grupo: 'Hola, vengo de la página web de Innovate Solutions Group y quiero información.',
+    software: 'Hola, vengo de la página web y quiero cotizar un software para mi empresa.',
+    apps: 'Hola, vengo de la página web y quiero información sobre sus aplicaciones.'
+  };
+  var base = document.body.getAttribute('data-mensaje') || 'tienda';
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    var texto = MENSAJES[a.getAttribute('data-wa')] || MENSAJES[base];
+    a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(texto);
+  });
   document.getElementById('anio') && (document.getElementById('anio').textContent = new Date().getFullYear());
 
   var top = document.querySelector('.top');
