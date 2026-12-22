@@ -105,3 +105,17 @@ h2{font-weight:750}
   .top .brand span{font-size:.82rem}
 }
 @media (prefers-reduced-motion:reduce){.activo figure img{animation:none}}
+
+/* los dos modos: app compartida por suscripción y app exclusiva */
+.sub{color:var(--soft);margin-top:12px;max-width:58ch}
+.modos{display:grid;grid-template-columns:1fr 1fr;margin-top:52px;border:2px solid var(--noche);border-radius:16px;overflow:hidden}
+.modos>div{padding:36px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.modos .propia{background:var(--noche);color:#fff}
+.modos h3{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+.modos .propia h3{color:var(--mint)}
+.modos ul{padding-left:20px;display:grid;gap:8px;margin-bottom:12px}
+.modos a{margin-top:auto;font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px}
+.modos .propia a{color:var(--cyan)}
+.servicios{margin-top:0}
+.como+.servicios{margin-top:0}
+@media (max-width:860px){.modos{grid-template-columns:1fr}.modos>div{padding:28px 22px}}
